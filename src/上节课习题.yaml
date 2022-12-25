@@ -25,11 +25,9 @@ $schema: Slideshow
               # 输出内容：一句话
               ```
               - **<font color=da7332>⚠️注意</font>**:要打印的文本，需要放在引号"…"或'…'内。
-
-              最经典的案例，莫过于2007年乔布斯在iPhone发布会上的演讲。他没有直接介绍苹果的新产品，而是通过回顾时间线展开👇
             对齐: 居左
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/R_FE8rk62ZYp8MPImyVkQ.webp.png
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/kZWV17BSyZoITjUBJWJEM.webp.png
         - 文本:
             内容: |
              同理，我们在年终总结，或是年会上发表演讲时，也可以通过回顾自己加入公司第一年、第二年、第三年的成长经历（时间顺序），或是在不同岗位上的成长（空间顺序）。
