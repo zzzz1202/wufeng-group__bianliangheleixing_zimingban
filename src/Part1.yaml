@@ -121,13 +121,8 @@ $schema: Dialog
             # 让 chapter 等于 chapter 加 1 
             _______
             print(chapter)
-    - 旁白: 如果遇到困难，可以点击"Hello World!" 有提示💡 
-
-    - 沙盒:
-        代码: print("____")
-        代码文件名: print
-        案例: 入门
-        
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/nRJzZwSEwe-mxyf1c5m-z.webp.png
     - 发言:
         谁: 吴枫
         说:
