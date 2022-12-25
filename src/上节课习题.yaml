@@ -1,7 +1,7 @@
 $schema: Slideshow
 
 幻灯片:
-  标题: 信息块
+  标题: 知识回顾卡
   脚标: true  
   背景颜色: 白
   
@@ -32,6 +32,35 @@ $schema: Slideshow
             路径:  https://static.cleword.cn/uploads/f7cd58e0/kZWV17BSyZoITjUBJWJEM.webp.png
         
       
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part1 打印与注释</h2></center>
+        - 文本:
+            内容: |
+              **1.2 注释**
+
+              解释代码+给予提示
+              在字符串中以#开头，将内容变为注释
+              ```python
+              print('第一句话')
+              print('第二句话')
+              ```
+              输出结果：
+              ```
+              第一句话
+              第二句话
+              ```
+              - **<font color=da7332>⚠️注意</font>**:要打印的文本，需要放在引号"…"或'…'内。
+              
+              举例：
+            对齐: 居中
+        - 图片:
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/kZWV17BSyZoITjUBJWJEM.webp.png
+
+
 
 
       - 故事:
