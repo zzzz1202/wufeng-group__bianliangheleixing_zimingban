@@ -52,6 +52,11 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/f7cd58e0/GXa-EEhZ6ihiC3lla5GJj.webp.png
     - 旁白: 就像👆上面这种情况……怎么办？
     - 发言:
+        谁: 小聂
+        说:
+        - |
+         别绕弯子了，快说！👀
+    - 发言:
         谁: 吴枫  
         自动播放: 是
         说:
