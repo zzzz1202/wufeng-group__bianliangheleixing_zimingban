@@ -73,8 +73,9 @@ $schema: Dialog
               ```
               pi = 3.14  # 将 3.14 绑定到 pi 上
               a = 1 + 1  # 将 2 绑定到 a 上
-              print(pi) # 将输出 3.14
-              print(a) # 将输出 2 
+              
+              - print(pi) # 将输出 3.14
+              - print(a) # 将输出 2 
               ```
     - 发言:
         谁: 吴枫  
