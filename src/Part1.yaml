@@ -114,6 +114,13 @@ $schema: Dialog
         名词解释: 
           - 名词: 章节
             解释: chapter：章节    
+    - 沙盒:
+        代码: |
+            # 初始章节 设置为 1  
+            chapter = 1
+            # 让 chapter 等于 chapter 加 1 
+            _______
+            print(chapter)
     - 旁白: 如果遇到困难，可以点击"Hello World!" 有提示💡 
 
     - 沙盒:
