@@ -60,7 +60,6 @@ $schema: Slideshow
 
 
 
-
       - 故事:
         - 布局:
             可视宽度: 大            
@@ -84,27 +83,25 @@ $schema: Slideshow
             路径: https://static.cleword.cn/uploads/f7cd58e0/OtS6yVo5Ev_uzAhQUOYrE.webp.png
 
 
-
       
       - 故事:
         - 布局:
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>3⃣️ 字词法</h2></center>
-        - 换行:
+              <h2><center>Part2 数学</h2></center>
         - 文本:
             内容: |
-             **<font color=#683AF0>字词法，即将要讲述的要点，分别提取出一个字，再组合成大家熟悉的词汇。</font>**
- 
-             比如，某老年人社区服务公司的领导是这样说的：“我们的使命可以总结为**「孙-悟-空」**这三个字，接下来我为大家一一解释”。
-            对齐: 居左
+              **2.2 更有挑战的数学**
+
+              - // 整数除法
+              - % 除法的剩余部分
+              - ** 指数
+              
+              举例：
+            对齐: 居中
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/3x4G2gJVURzgoLOxDIWN6.webp.png
-        - 文本:
-            内容: |
-             你看，这样的演讲是不是更加令人印象深刻呢？即使你记不住整场演讲的内容，也一定会记住”孙悟空“这个词。
-            对齐: 居左
+            路径: https://static.cleword.cn/uploads/f7cd58e0/kF9omrW3sBZ9tzpqjRr74.webp.png
         
 
       
