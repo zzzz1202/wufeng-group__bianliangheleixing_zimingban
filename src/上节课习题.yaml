@@ -66,28 +66,22 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>2️⃣ 递进法</h2></center>
-        - 换行:
+              <h2><center>Part2 数学</h2></center>
         - 文本:
             内容: |
-              **<font color=#683AF0>递进法，就是寻找内容之间的逻辑关系，按照依次递进的方法进行排列。</font>**
- 
-              举个例子，小C在介绍选拔产品经理的标准时，指出了以下3个要素：
-              1. 能够调研用户需求
-              2. 市场分析能力
-              3. 懂技术
+              **2.1 简单的数学**
+
+              * 加法：+ 
+              * 减法：- 
+              * 乘法：\*
+              * 除法：/ 
+
+              - **<font color=da7332>注意</font>**：不要使用 引号 **' '** 或者**“ ”**
               
-              我们往往很难同时记住这三点，但是，如果我们这样说👇
+              举例：
+            对齐: 居中
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/xRW1v4-cXJNdGNHwIlkUs.webp.png
-        - 文本:
-            内容: |
-              你发现没有，按照「用户需要 - 企业盈利 - 可以实现」这样递进的逻辑进行说明，要比只是简单罗列信息，更容易被我们记住？
-        - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/JvLUClBS-7bPLUvYk2ov1.webp.png
-        - 文本:
-            内容: |
-              采用递进法，要求3个要点之间环环相扣，上一个要点，是下一个要点的前提。
+            路径: https://static.cleword.cn/uploads/f7cd58e0/OtS6yVo5Ev_uzAhQUOYrE.webp.png
 
 
 
