@@ -104,3 +104,14 @@ $schema: Slideshow
             路径: https://static.cleword.cn/uploads/f7cd58e0/kF9omrW3sBZ9tzpqjRr74.webp.png
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/lcJyGGdT8jRgoOAGEKVA4.webp.png
+      
+      
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>总结</h2></center>
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/6oFHMzd-t0N4P8JcRtqxV.webp.png
