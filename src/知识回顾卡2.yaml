@@ -77,20 +77,9 @@ $schema: Slideshow
             内容: |
               **2.1 变量类型**
 
-              **变量名****<font color=#683AF0>可以</font>**：
-              1. 是**中文**
-              2. 包含字母、数字、**下划线**
-              3. 区分大小写
-
-              **变量名****<font color=da7332>不能</font>**：
-              1. 不能以数字开头
-              2. 不能用除下划线 **_** 以外的特殊字符
-              3. 不能用保留关键字(如：if,for,try, ...)
-              
-              举例：
-            对齐: 居中
+            对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/ZLIYh0gxkFJ_KEfDsvxCS.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/pttZSgNyxd39qnTKyN41j.webp.png
 
 
       
