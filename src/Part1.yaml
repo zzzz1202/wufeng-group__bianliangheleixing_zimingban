@@ -273,7 +273,9 @@ $schema: Dialog
             解释: price：价格
     - 沙盒:
         代码: |
+          #给价格赋值
           price = ___
+          # 价格乘 0.66 后，继续赋值给 price
           price = ___ * ____
           print(price)
     - 撒花: 
