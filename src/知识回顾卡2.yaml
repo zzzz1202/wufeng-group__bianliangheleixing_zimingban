@@ -1,0 +1,117 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾卡
+  脚标: true  
+  背景颜色: 白
+  
+  内容:
+      
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part1 变量</h2></center>
+        - 文本:
+            内容: |
+              **1.1 打印**
+
+              用到 **print()** 函数。
+              打印「一句话」，代码⬇️：
+              ```python
+              print('一句话')
+              # 输出内容：一句话
+              ```
+              - **<font color=da7332>⚠️注意</font>**:要打印的文本，需要放在引号"…"或'…'内。
+              
+              举例：
+            对齐: 居中
+        - 图片:
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/kZWV17BSyZoITjUBJWJEM.webp.png
+        
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part1 打印与注释</h2></center>
+        - 文本:
+            内容: |
+              **1.2 注释**
+
+              **意义**：解释代码+给予提示
+              **用法**：在字符串中以#开头，将内容变为注释
+              ```python
+              #print('第一句话')
+              print('第二句话')
+              ```
+              输出结果：
+              ```
+              第二句话
+              ```
+              
+              举例：
+            对齐: 居中
+        - 图片:
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/NCPUyA7_s4KvkKfmhduCi.webp.png
+
+
+
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part2 数学</h2></center>
+        - 文本:
+            内容: |
+              **2.1 简单的数学**
+
+              * 加法：+ 
+              * 减法：- 
+              * 乘法：\*
+              * 除法：/ 
+
+              - **<font color=da7332>注意</font>**：不要使用 引号 **' '** 或者**“ ”**
+              
+              举例：
+            对齐: 居中
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/OtS6yVo5Ev_uzAhQUOYrE.webp.png
+
+
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>Part2 数学</h2></center>
+        - 文本:
+            内容: |
+              **2.2 更有挑战的数学**
+
+              - // 整数除法
+              - % 除法的剩余部分
+              - ** 指数
+              
+              举例：
+            对齐: 居中
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/kF9omrW3sBZ9tzpqjRr74.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/lcJyGGdT8jRgoOAGEKVA4.webp.png
+      
+      
+      
+      - 故事:
+        - 布局:
+            可视宽度: 大            
+        - 文本:
+            内容: |
+              <h2><center>总结</h2></center>
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/6oFHMzd-t0N4P8JcRtqxV.webp.png
