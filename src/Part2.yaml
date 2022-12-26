@@ -121,7 +121,8 @@ $schema: Dialog
           # 用 type 识别，用 print 打印
           print("变量 days 的类型是：", ____)
           print("变量 sec_in_hour 的类型是：",_____)
-
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/kv9XDPyeENC1GPXDHiyfx.webp.png
 
     - 大纲:
         标题: 2.1 简单的数学
