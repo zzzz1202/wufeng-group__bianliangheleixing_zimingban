@@ -63,7 +63,7 @@ $schema: Dialog
         自动播放: 是
         说:
           - 没事我们先往下看，看到下面的具体例子或许就更清晰了
-          - 在Python中，我们大致可以分成7类
+          - 在Python中，我们大致可以分成 7类
     - 图片:
         地址: https://static.cleword.cn/uploads/f7cd58e0/yVq8Ii3CrGSfVPhRNNyvX.webp.png
     - 发言:
