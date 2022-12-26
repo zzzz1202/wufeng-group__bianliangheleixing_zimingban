@@ -77,6 +77,8 @@ $schema: Slideshow
             内容: |
               **2.1 变量类型**
 
+              识别：type( ) 函数
+
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/pttZSgNyxd39qnTKyN41j.webp.png
@@ -88,10 +90,10 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>Part2 数学</h2></center>
+              <h2><center>Part2 类型</h2></center>
         - 文本:
             内容: |
-              **2.2 更有挑战的数学**
+              **2.3 浮点数和整数**
 
               - // 整数除法
               - % 除法的剩余部分
