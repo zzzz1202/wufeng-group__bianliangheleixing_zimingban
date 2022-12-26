@@ -101,11 +101,9 @@ $schema: Slideshow
               整型号(int)：整数
               
               举例：
-            对齐: 居中
+            对齐: 居左
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/kF9omrW3sBZ9tzpqjRr74.webp.png
-        - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/lcJyGGdT8jRgoOAGEKVA4.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/7xQOdOTW_mRpPxrcCbG2E.webp.png
       
       
       
