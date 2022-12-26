@@ -18,9 +18,7 @@ $schema: Slideshow
             内容: |
               **1.1 给变量赋值**
 
-              用 **=** 赋值变量
-              
-              举例：
+              用 **=** 赋值变量              
             对齐: 居左
         - 图片:
             路径:  https://static.cleword.cn/uploads/f7cd58e0/-1snnTdGH_Oo3Y6otQza4.webp.png        
@@ -28,9 +26,7 @@ $schema: Slideshow
             内容: |
               **1.2 运用变量**
 
-              用变量来计算
-              
-              举例：
+              用变量来计算              
             对齐: 居左
         - 图片:
             路径:  https://static.cleword.cn/uploads/f7cd58e0/2-fhSLtkjjPhC34r1vdan.webp.png
@@ -54,9 +50,7 @@ $schema: Slideshow
               **变量名****<font color=da7332>不能</font>**：
               1. 不能以数字开头
               2. 不能用除下划线 **_** 以外的特殊字符
-              3. 不能用保留关键字(如：if,for,try, ...)
-              
-              举例：
+              3. 不能用保留关键字(如：if,for,try, ...)                            
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/ZLIYh0gxkFJ_KEfDsvxCS.webp.png
@@ -76,7 +70,6 @@ $schema: Slideshow
               **2.1 变量类型**
 
               识别：type( ) 函数
-
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/pttZSgNyxd39qnTKyN41j.webp.png
@@ -97,8 +90,7 @@ $schema: Slideshow
 
               浮点型( **float** )：有小数点
               整型号( **int** )：整数
-              
-              举例：
+                            
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/7xQOdOTW_mRpPxrcCbG2E.webp.png
@@ -116,9 +108,7 @@ $schema: Slideshow
               **2.4 字符串**
 
               连接：+ 
-              复制：*
-              
-              举例：
+              复制：*              
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/AvzmW68TX4yfAsloQ0-9W.webp.png
