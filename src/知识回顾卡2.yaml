@@ -26,6 +26,16 @@ $schema: Slideshow
             路径:  https://static.cleword.cn/uploads/f7cd58e0/-1snnTdGH_Oo3Y6otQza4.webp.png
         - 图片:
             路径:  https://static.cleword.cn/uploads/f7cd58e0/2c5-Fn4UL3fXRZlHPsmhM.webp.png
+        - 文本:
+            内容: |
+              **1.2 运用变量**
+
+              用变量来计算
+              
+              举例：
+            对齐: 居中
+        - 图片:
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/2-fhSLtkjjPhC34r1vdan.webp.png
         
       
       - 故事:
@@ -33,26 +43,22 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>Part1 打印与注释</h2></center>
+              <h2><center>Part1 变量</h2></center>
         - 文本:
             内容: |
-              **1.2 注释**
+              **1.3 变量名的要求**
 
-              **意义**：解释代码+给予提示
-              **用法**：在字符串中以#开头，将内容变为注释
-              ```python
-              #print('第一句话')
-              print('第二句话')
-              ```
-              输出结果：
-              ```
-              第二句话
-              ```
+              * 加法：+ 
+              * 减法：- 
+              * 乘法：\*
+              * 除法：/ 
+
+              - **<font color=da7332>注意</font>**：不要使用 引号 **' '** 或者**“ ”**
               
               举例：
             对齐: 居中
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/NCPUyA7_s4KvkKfmhduCi.webp.png
+            路径: https://static.cleword.cn/uploads/f7cd58e0/OtS6yVo5Ev_uzAhQUOYrE.webp.png
 
 
 
@@ -61,17 +67,20 @@ $schema: Slideshow
             可视宽度: 大            
         - 文本:
             内容: |
-              <h2><center>Part2 数学</h2></center>
+              <h2><center>Part1 变量</h2></center>
         - 文本:
             内容: |
-              **2.1 简单的数学**
+              **1.3 变量名的要求**
 
-              * 加法：+ 
-              * 减法：- 
-              * 乘法：\*
-              * 除法：/ 
+              **变量名****<font color=#683AF0>可以</font>**：
+              1. 是**中文**
+              2. 包含字母、数字、**下划线**
+              3. 区分大小写
 
-              - **<font color=da7332>注意</font>**：不要使用 引号 **' '** 或者**“ ”**
+              **变量名****<font color=da7332>不能</font>**：
+              1. 不能以数字开头
+              2. 不能用除下划线 **_** 以外的特殊字符
+              3. 不能用保留关键字(如：if,for,try, ...)
               
               举例：
             对齐: 居中
