@@ -184,6 +184,19 @@ $schema: Dialog
             1. 不能以数字开头
             2. 不能用除下划线 **_** 以外的特殊字符
             3. 不能用保留关键字(如：if,for,try, ...)
+        名词解释:
+          - 名词: 保留关键字
+            解释: |
+              保留关键字也称为关键字，指被编程语言内部定义并保留使用的标识符，程序员编写程序时不能定义与保留字相同的标识符。每种程序设计语言都有一套保留字，保留字一般用来构成程序整体框架、表达关键值和具有结构性的复杂语义等。掌握一门编程语言首先要熟记其所对应的保留字。Python中的保留关键字如下：
+              ```
+              False      await      else       import     pass
+              None       break      except     in         raise
+              True       class      finally    is         return
+              and        continue   for        lambda     try
+              as         def        from       nonlocal   while
+              assert     del        global     not        with
+              async      elif       if         or         yield
+              ```
     - 旁白: 在后面的课程中，我也会通过代码注释，来给你一些提示。
     - 发言:
         谁: 吴枫
