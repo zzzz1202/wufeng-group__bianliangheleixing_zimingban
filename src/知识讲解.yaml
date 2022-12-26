@@ -234,7 +234,7 @@ $schema: Dialog
             说: 
             - 很不错！期待下一次再会，继续加油！
         - 图片:
-            地址: https://static.cleword.cn/uploads/f7cd58e0/6oFHMzd-t0N4P8JcRtqxV.webp.png     
+            地址: https://static.cleword.cn/uploads/f7cd58e0/yFe1DNBYGS3pR43lPsYFa.webp.png 
       - 模式: 我可能还需要再看看
         内容:   
         - 发言:
@@ -243,7 +243,7 @@ $schema: Dialog
             说: 
             - 没事，我这里准备了一份思维导图。再帮你理一理吧～我们真的学会才是最重要的。
         - 图片:
-            地址: https://static.cleword.cn/uploads/f7cd58e0/6oFHMzd-t0N4P8JcRtqxV.webp.png
+            地址: https://static.cleword.cn/uploads/f7cd58e0/yFe1DNBYGS3pR43lPsYFa.webp.png 
         - 发言:
             谁: 吴枫
             自动播放: 是
