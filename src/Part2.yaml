@@ -123,7 +123,15 @@ $schema: Dialog
           print("变量 sec_in_hour 的类型是：",_____)
     - 图片:
         地址: https://static.cleword.cn/uploads/f7cd58e0/kv9XDPyeENC1GPXDHiyfx.webp.png
-
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:
+          - | 
+            对照一下，根据结果我们知道：
+            - days：是 float 类型
+            - sec_in_hour：是 int 类型
+          - 都属于 **数字类型** 这个大类对吧
     - 大纲:
         标题: 2.1 简单的数学
         等级: 2
