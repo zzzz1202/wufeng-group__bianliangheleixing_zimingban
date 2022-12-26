@@ -16,20 +16,16 @@ $schema: Slideshow
               <h2><center>Part1 变量</h2></center>
         - 文本:
             内容: |
-              **1.1 打印**
+              **1.1 给变量赋值**
 
-              用到 **print()** 函数。
-              打印「一句话」，代码⬇️：
-              ```python
-              print('一句话')
-              # 输出内容：一句话
-              ```
-              - **<font color=da7332>⚠️注意</font>**:要打印的文本，需要放在引号"…"或'…'内。
+              用 **=** 来赋值变量
               
               举例：
             对齐: 居中
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/kZWV17BSyZoITjUBJWJEM.webp.png
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/-1snnTdGH_Oo3Y6otQza4.webp.png
+        - 图片:
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/2c5-Fn4UL3fXRZlHPsmhM.webp.png
         
       
       - 故事:
