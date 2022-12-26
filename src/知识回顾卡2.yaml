@@ -23,9 +23,7 @@ $schema: Slideshow
               举例：
             对齐: 居左
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/-1snnTdGH_Oo3Y6otQza4.webp.png
-        - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/2c5-Fn4UL3fXRZlHPsmhM.webp.png
+            路径:  https://static.cleword.cn/uploads/f7cd58e0/-1snnTdGH_Oo3Y6otQza4.webp.png        
         - 文本:
             内容: |
               **1.2 运用变量**
