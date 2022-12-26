@@ -115,7 +115,7 @@ $schema: Slideshow
               <h2><center>Part2 类型</h2></center>
         - 文本:
             内容: |
-              **2.3 浮点数和整数**
+              **2.4 字符串**
 
               浮点型(float)：有小数点
               整型号(int)：整数
@@ -124,6 +124,8 @@ $schema: Slideshow
             对齐: 居左
         - 图片:
             路径: https://static.cleword.cn/uploads/f7cd58e0/AvzmW68TX4yfAsloQ0-9W.webp.png
+        - 图片:
+            路径: https://static.cleword.cn/uploads/f7cd58e0/B0E9Wyd9_XDcRXe-2hzgC.webp.png
       
       
       
