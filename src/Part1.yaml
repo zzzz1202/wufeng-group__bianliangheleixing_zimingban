@@ -103,7 +103,7 @@ $schema: Dialog
           **用代码表达：**
 
           我们已完成了第一章节的学习，现在是第二章。
-            ```
+            ```python
             # 初始章节 设置为 1  
             chapter = 1
             # 让 chapter 等于 chapter 加 1 
