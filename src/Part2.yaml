@@ -375,3 +375,7 @@ $schema: Dialog
         说:        
           - |
            恭喜你～学会了！
+          - 到这里，**Part2 类型** 的部分就结束了。这里知识点有些杂，我们来简单总结一下
+          - Part2 我们讲了变量有哪些类型，其中着重说了说数字类型中的浮点数和整数，随后我们讲到了用 **+** 、 **\*** 分别把字符串连接、复制。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/X5vl4vk3k5G5asbRQ20vL.webp.png
