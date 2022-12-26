@@ -280,3 +280,16 @@ $schema: Dialog
           language = 'Python'
           # 输出，点击运行试试
           print(language)
+    - 发言:
+        谁: 吴枫
+        说:
+          - 看到
+          - |
+            # 接下来做一个利用字符串立 Flag 的练习
+            你需要使用字符串变量 name(姓名) 保存你的姓名或者昵称
+            利用字符串变量 flag 保存你的豪言壮语，例如：
+            ```
+            name = '吴小枫'
+            flag = '我接下来会用21天的时间，学会 Python 并应用在工作上！'
+            print(name,'说：',flag)
+            ```
