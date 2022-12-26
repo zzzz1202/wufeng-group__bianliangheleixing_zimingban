@@ -289,6 +289,8 @@ $schema: Dialog
         说:
           - 到这里，**Part1 变量** 的部分就结束了。我们来简单总结一下
           - Part1 我们讲了怎么给变量赋值、用变量计算、以及变量命名的要求。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/f7cd58e0/zxRKWXpwYPJaSWsQXMn5V.webp.png
     - 单选:
         选项:
         - 👌
