@@ -107,7 +107,7 @@ $schema: Dialog
             这些变量分别是什么类型？
             ```python
             # 两个变量⬇
-            days = 126 / 6
+            days = 125 / 6
             sec_in_hour = 60 * 60
             # 用 type 识别，用 print 打印
             print("变量 days 的类型是：", type(days))
@@ -116,7 +116,7 @@ $schema: Dialog
     - 沙盒:
         代码: |
           # 两个变量⬇
-          days = 126 / 6
+          days = 125 / 6
           sec_in_hour = 60 * 60
           # 用 type 识别，用 print 打印
           print("变量 days 的类型是：", ____)
@@ -146,6 +146,16 @@ $schema: Dialog
         说:
         - |
          我有问题！都是数字，这两个有什么区别？
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:
+          - | 
+            很好！回到刚刚的问题上：
+            - days = 125/6 ➡️ 21.0 
+            - sec_in_hour = 60 * 60 ➡️ 3600 
+            有小数点，所以是 浮点型(float)； ，
+            所以是整型号(int)
     
     
     - 大纲:
