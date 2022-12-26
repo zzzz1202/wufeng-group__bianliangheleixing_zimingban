@@ -87,7 +87,7 @@ $schema: Dialog
             print(type(520))
             ```
             输出⬇：
-            ```
+            ```python
             <class 'int'>
             ```
     
