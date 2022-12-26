@@ -203,9 +203,8 @@ $schema: Dialog
             ```
     - 沙盒:
         代码: |
-          # 总距离(dist)
+            # 总距离(dist)
             dist_km = 4245.9
-
             # 车速(velocity)
             velocity = 60
 
