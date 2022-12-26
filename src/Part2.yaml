@@ -66,7 +66,30 @@ $schema: Dialog
           - 在Python中，我们大致可以分成7类
     - 图片:
         地址: https://static.cleword.cn/uploads/f7cd58e0/e3R84j9Jv-X947A0Q-Hc0.webp.png
-          
+    - 发言:
+        谁: 小聂
+        说:
+        - |
+         这么多！
+    - 发言:
+        谁: 张萌
+        说:
+        - |
+         我们怎么辨别我们的变量是那种类型呢？      
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:
+          - 我们可以使用使用 **type()** 函数来识别。同时用 **print()** 打印结果。
+          - |
+           举个🌰：
+            ```python
+            print(type(520))
+            ```
+            输出⬇：
+            ```
+            <class 'int'>
+            ```
     
 
 
