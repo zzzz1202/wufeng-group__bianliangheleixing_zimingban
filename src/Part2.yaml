@@ -92,7 +92,35 @@ $schema: Dialog
             ```
     - 图片:
         地址: https://static.cleword.cn/uploads/f7cd58e0/HiglTYr-PY9Au9bEJwJfH.webp.png
-    
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:
+          - 这是我们就得到了「520」的类型是： **int** 
+          - 对照上表我们可以发现是属于 **数据类型** 
+          - 简单吧！该你来试试了！
+    - 发言:
+        谁: 吴枫
+        自动播放: 是
+        说:
+          - | 
+            这些变量分别是什么类型？
+            ```python
+            # 两个变量⬇
+            days = 126 / 6
+            sec_in_hour = 60 * 60
+            # 用 type 识别，用 print 打印
+            print("变量 days 的类型是：", type(days))
+            print("变量 sec_in_hour 的类型是：",type(sec_in_hour))
+            ```
+    - 沙盒:
+        代码: |
+          # 两个变量⬇
+          days = 126 / 6
+          sec_in_hour = 60 * 60
+          # 用 type 识别，用 print 打印
+          print("变量 days 的类型是：", ____)
+          print("变量 sec_in_hour 的类型是：",_____)
 
 
     - 大纲:
