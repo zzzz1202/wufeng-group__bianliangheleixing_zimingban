@@ -29,7 +29,7 @@ $schema: Slideshow
               举例：
             对齐: 居中
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/kZWV17BSyZoITjUBJWJEM.webp.png
+            路径:  https://res.pandateacher.com/CD6OB2TG1672910476770.png
         
       
       - 故事:
@@ -56,7 +56,7 @@ $schema: Slideshow
               举例：
             对齐: 居中
         - 图片:
-            路径:  https://static.cleword.cn/uploads/f7cd58e0/NCPUyA7_s4KvkKfmhduCi.webp.png
+            路径:  https://res.pandateacher.com/2QDT438P1672914797734.png
 
 
 
@@ -80,7 +80,7 @@ $schema: Slideshow
               举例：
             对齐: 居中
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/OtS6yVo5Ev_uzAhQUOYrE.webp.png
+            路径: https://res.pandateacher.com/CRKUNS2L1672915127473.png
 
 
       
@@ -101,9 +101,9 @@ $schema: Slideshow
               举例：
             对齐: 居中
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/kF9omrW3sBZ9tzpqjRr74.webp.png
+            路径: https://res.pandateacher.com/Y9IXYC7T1672915263943.png
         - 图片:
-            路径: https://static.cleword.cn/uploads/f7cd58e0/lcJyGGdT8jRgoOAGEKVA4.webp.png
+            路径: https://res.pandateacher.com/QICPHVHR1672915328565.png
       
       
       
