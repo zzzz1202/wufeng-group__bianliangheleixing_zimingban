@@ -17,12 +17,12 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫  
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5  
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -52,7 +52,7 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/f7cd58e0/GXa-EEhZ6ihiC3lla5GJj.webp.png
     - 旁白: 就像👆上面这种情况……怎么办？
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          别绕弯子了，快说！👀
@@ -82,8 +82,9 @@ $schema: Dialog
         说:      
         - | 
           下面的例子会更生动一些，点击运行。然后思考一下
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           #把（500+20）的计算结果，绑定到result上
           result = 500 + 20
           #用 print 输出结果
@@ -113,8 +114,9 @@ $schema: Dialog
         名词解释: 
           - 名词: 章节
             解释: chapter：章节    
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
             # 初始章节 设置为 1  
             chapter = 1
             # 让 chapter 等于 chapter 加 1 
@@ -176,8 +178,9 @@ $schema: Dialog
         名词解释:
           - 名词: 价格
             解释: price：价格
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           #给价格赋值
           price = ___
           # 价格乘 0.66 后，继续赋值给 price
@@ -240,7 +243,7 @@ $schema: Dialog
               async      elif       if         or         yield
               ```
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          这都是啥跟啥呀😵‍💫，能不能举些例子？

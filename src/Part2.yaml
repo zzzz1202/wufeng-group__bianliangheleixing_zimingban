@@ -19,12 +19,12 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫  
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5  
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -38,7 +38,7 @@ $schema: Dialog
     
 
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          我先提问！这个类型，跟我们刚刚Part1里学到的 **变量** 有什么关系呢？
@@ -55,7 +55,7 @@ $schema: Dialog
         说:
           - 现在理解了吗？
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          好像……理解了吧
@@ -75,12 +75,12 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/f7cd58e0/yVq8Ii3CrGSfVPhRNNyvX.webp.png
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          这么多！
     - 发言:
-        谁: 张萌
+        谁: 小南
         说:
         - |
          我们怎么辨别我们的变量是那种类型呢？      
@@ -128,8 +128,9 @@ $schema: Dialog
             print("变量 days 的类型是：", type(days))
             print("变量 sec_in_hour 的类型是：",type(sec_in_hour))
             ```
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 两个变量⬇
           days = 125 / 6
           sec_in_hour = 60 * 60
@@ -157,7 +158,7 @@ $schema: Dialog
             - sec_in_hour：是 int 类型
           - 都属于 **数字类型** 这个大类对吧
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          我有问题！都是数字，这两个有什么区别？
@@ -208,8 +209,9 @@ $schema: Dialog
             time_days = int(time_h / ____ ) + _____ 
             print("行驶总共需要完整天数：", ____ )
             ```
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
             # 总距离(dist)
             dist_km = 4245.9
             # 车速(velocity)
@@ -232,7 +234,7 @@ $schema: Dialog
             int(time_h / 24 ) + 1          
             ```
     - 发言:
-        谁: 张萌
+        谁: 小南
         说:
         - |
          有，我刚还想用上节课用到的整除呢    
@@ -245,7 +247,7 @@ $schema: Dialog
           - 题目中我们需要的结果是整数（天数），time_h / 24 的结果是一个 float(浮点型)有小数。
           - 这时我们用 int() 这个函数，就可以将 float 转化成 **整形(int)** ，也就是我们需要的整数了。     
     - 发言:
-        谁: 张萌
+        谁: 小南
         说:
         - |
          Get!
@@ -262,7 +264,7 @@ $schema: Dialog
           - | 
             好的， **数字** 我们就讲到这里。接下来我们要学习 **字符串** 。
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          字符串？是什么？🤨
@@ -274,8 +276,9 @@ $schema: Dialog
             还记得上节课我们打印的"Hello World！"吗～那就算一个“字符串”。
           - 在 Python 中，字符串可以用来存储信息。但一定要注意，必须要把它包含在 引号（ ‘ ’ 或 “ ” ）中。
     - 旁白: 来看一下下面的例子⬇
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 举个🌰，将 Python 保存在 变量 language 中
           language = 'Python'
           # 输出，点击运行试试
@@ -299,8 +302,9 @@ $schema: Dialog
             print(name + '说：' + flag)
             ```
     - 旁白: 该你了📝
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 姓名(name)
           name = ___ 
           # 豪言壮语
@@ -341,7 +345,7 @@ $schema: Dialog
             或许你都没有发现，就在刚刚：你成功的把 3 个变量串在了一起打印输出了🎉
           - 这也意味着，我们可以将多个字符串 串连到另外一个字符串变量中。
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          啥意思？这句话我没懂
@@ -361,8 +365,9 @@ $schema: Dialog
            不仅如此！我们还可以用乘法 **\*** 来多次复制字符串。
            - 如: flag * n ,就会复制 flag n 次。
     - 旁白: 来！我们上手试一下
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 先练习串连字符串
           name = '吴小枫'
           flag = '我接下来会用21天的时间，学会 Python 并应用在工作上！'

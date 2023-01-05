@@ -41,12 +41,12 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫  
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5  
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -63,7 +63,7 @@ $schema: Dialog
         说:
         - 同学，我们又见面了！ 
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          我们今天学什么呢？👀
@@ -74,12 +74,7 @@ $schema: Dialog
         - 别着急！
         - 我先考考你，上节课的内容还记得多少？🧏🏻
     - 发言:
-        谁: 小聂
-        说:
-        - |
-         上节课～上节课是什么来着🤦
-    - 发言:
-        谁: 张萌
+        谁: 小5
         说:
         - |
          上节课叫「初识Python」，带我们了解了……
@@ -121,7 +116,7 @@ $schema: Dialog
 
 
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          现在可以跟我们说今天学什么了吧🤩
@@ -131,7 +126,7 @@ $schema: Dialog
         说:
         - 今天我们学「**变量和类型**」
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          😓废话，我看标题都知道。那到底是啥……
