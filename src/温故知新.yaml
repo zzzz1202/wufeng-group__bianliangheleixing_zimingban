@@ -11,12 +11,12 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫  
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5  
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -31,10 +31,11 @@ $schema: Dialog
         谁: 吴枫  
         自动播放: 是
         说:
-          - 上节课我们叫「初识Python」
+          - 上节课是「初识Python」
           - 学习了如何打印、使用注释，如何用Python来解数学、甚至是有些难度的数学……
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 打印：放在引号"…"或'…'内
           print("打印")
           # 注释：将#放在第一行print前，代码就不会执行
@@ -52,8 +53,7 @@ $schema: Dialog
           print( 18 % 4)
           # 指数 2的10次方
           print(2 ** 10)
-        代码文件名: 汇总
-        案例: 知识回顾
+
     - 旁白: 有没有想起来一些👀
     - 发言:
         谁: 吴枫  
@@ -69,12 +69,12 @@ $schema: Dialog
         标题: 知识回顾卡
         描述: 点击查看
     - 发言:
-        谁: 小聂
+        谁: 小5
         说:
         - |
          OK！全回忆起来了！
     - 发言:
-        谁: 张萌
+        谁: 小南
         说:
         - |
          这个卡片太好用了！
