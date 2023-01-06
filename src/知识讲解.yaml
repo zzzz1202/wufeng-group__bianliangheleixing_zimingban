@@ -41,7 +41,7 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫  
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小5  
+    - 姓名: 小5 
       方向: right   
       地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
     - 姓名: 小南 
@@ -125,7 +125,7 @@ $schema: Dialog
         自动播放: 是
         说:
         - 今天我们学「**变量和类型**」
-
+    
 
 
     - 大纲:
@@ -151,7 +151,7 @@ $schema: Dialog
         自动播放: 是
         说:
         - |
-         了解完变量，接下来我们来学习 **类型** 
+         了解完变量，接下来我们来学习 **数据类型** 
         
 
 
@@ -159,7 +159,7 @@ $schema: Dialog
     - 卡片:
         姓名: 吴枫
         路径: Part2
-        标题: Part2 类型
+        标题: Part2 数据类型
         描述: 点击卡片，前往探索！
 
 
